@@ -8,5 +8,6 @@ Central repository for managing project charters, standards, policies, and templ
 - [Policies](./policies/)
 - [Standards](./standards/)
 - [Templates](./templates/)
+- [OnBoarding](./onboarding/)
 
 All documentation must use clear, professional English and Markdown.
