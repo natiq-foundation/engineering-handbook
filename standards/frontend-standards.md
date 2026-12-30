@@ -3,9 +3,8 @@
 **Status**: Draft
 
 - **Framework**: React (PWA/TS) + Vite
-- **UI/UX Framework:** shadcn
-- **API SDK:** nq-sdk
-- **Template**: [natiq-frontend](https://github.com/natiq-foundation/natiq-frontend)
+- **UI/UX Framework:** Yakad
+- **Template**: [yakad-template](https://github.com/natiq-foundation/yakad/template)
 
 ## Naming
 
@@ -14,7 +13,7 @@
 
 ## Imports Priority
 
-1. React, Next
+1. React, NextJS
 2. Other dependencies
 3. Yakad(lib, ui, x, symbol)
 4. @/localfolders

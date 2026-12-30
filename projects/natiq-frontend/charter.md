@@ -48,6 +48,7 @@ The primary point of contact for users with Natiq—a modern gateway that builds
 ### Frontend
 
 - **Framework**: React(PWA)
+- **API SDK:** nq-sdk
 
 **Features as Template**:
 
@@ -72,13 +73,6 @@ The primary point of contact for users with Natiq—a modern gateway that builds
 #### Permissions
 
 - Notifictions
-
-#### URLs
-
-- /
-- /launcher
-- /launcher/settings
-- /iframe
 
 ### Infrastructure
 
