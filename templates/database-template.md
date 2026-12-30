@@ -22,6 +22,8 @@ Order: domains top to bottom, tables grouped by domain.
 
 # Database - [Project Name]
 
+**Status**: [Draft / Approved / In Progress]
+
 ## [Domain Name]
 
 ### [table_name]

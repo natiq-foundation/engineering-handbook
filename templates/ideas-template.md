@@ -29,6 +29,8 @@ ar, vr, gamification, privacy, performance
 
 # Ideas - [Project Name]
 
+**Status**: [Draft / Approved / In Progress]
+
 ## [Category Name]
 
 ### [Idea Title in Title Case]
