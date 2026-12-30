@@ -76,15 +76,6 @@
 - API Controller/Action name
 - API Controller/Action name
 
-#### DB Tables
-
-- Table name (Use case)
-  - related to...
-  - related to...
-- Table name (Use case)
-  - related to...
-  - related to...
-
 ### Infrastructure
 
 - **CI/CD**: GitHub Actions

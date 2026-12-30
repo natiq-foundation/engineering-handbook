@@ -68,15 +68,6 @@ A Telegram bot that engages users with daily Quranic content and other Islamic t
 - **Database**: PostgreSQL (shared across all platform instances)
 - **Broker**: Redis
 
-#### DB Tables
-
-- Table name (Use case)
-  - related to...
-  - related to...
-- Table name (Use case)
-  - related to...
-  - related to...
-
 ### Infrastructure
 
 - **CI/CD**: GitHub Actions
