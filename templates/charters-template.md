@@ -1,7 +1,5 @@
 # Project Charter - [Project Name]
 
-**Last Updated**: [Date]
-**Version**: 1.0.0
 **Status**: [Draft / Approved / In Progress]
 
 ---
