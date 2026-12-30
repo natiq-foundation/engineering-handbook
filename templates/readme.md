@@ -10,9 +10,3 @@ This folder contains reusable templates for project documentation.
 4. **Delete** any comment blocks (the `<!-- ... -->` sections) once you are done editing — they are instructions for you, not part of the final document.
 5. **Delete** any category, section, or example block you do not need.
 6. **Do not edit the template file itself.** Always work on your copy.
-
-## Available templates
-
-| Template file | Copy to | Purpose |
-|---|---|---|
-| `ideas-template.md` | `idea.md` | Capture and organize project ideas by category, with status, tags, problem, innovation, and differentiator for each idea. |
