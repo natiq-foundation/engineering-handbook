@@ -1,13 +1,14 @@
 # Documentation Standards
 
-## 1. Structure
+## Structure
 
 - One topic per file.
 - Start with a one-line purpose statement.
 - Use headings in order; do not skip levels.
 - Link to related documents instead of repeating them.
+- Do not number headings. Numbering causes unrelated diff lines in pull requests when sections are added or reordered.
 
-## 2. Writing
+## Writing
 
 - Write in plain language; short sentences.
 - Use active voice.
@@ -15,19 +16,19 @@
 - Prefer tables for rules, matrices, and options.
 - Prefer bullet lists over long paragraphs.
 
-## 3. Code and commands
+## Code and commands
 
 - Use fenced code blocks with a language tag.
 - Commands must be copy-pasteable.
 - Examples must be real and working.
 
-## 4. Links
+## Links
 
 - Use relative links inside the repo.
 - Use full URLs across repos.
 - Link text describes the destination, not "here".
 
-## 5. Maintenance
+## Maintenance
 
 - Every document has an owner via CODEOWNERS.
 - Stale docs are fixed in the same PR that changes the behavior.
