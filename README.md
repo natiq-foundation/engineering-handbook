@@ -1,13 +1,11 @@
-# Project Charter Hub
+# Project Handbook
 
-Central repository for managing project charters, standards, policies, and templates.
+Central handbook for executing projects at Organization — covering project documentation, standards, policies, templates, and everything teams need to run a project.
 
-## Organization
+## Repository Structure
 
-- [Charters](./charters/)
+- [Projects](./projects/)
 - [Policies](./policies/)
 - [Standards](./standards/)
 - [Templates](./templates/)
-- [OnBoarding](./onboarding/)
-
-All documentation must use clear, professional English and Markdown.
+- [Onboarding](./onboarding/)
