@@ -1,5 +1,7 @@
 # New Developer Guide
 
+**Status**: Draft
+
 ## Day one
 
 1. **Get access** — request it via an issue in this repo

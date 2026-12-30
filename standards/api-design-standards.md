@@ -1,5 +1,7 @@
 # API Design Standards
 
+**Status**: In Progress
+
 ## Style
 
 - RESTful by default; GraphQL or gRPC need a recorded decision.

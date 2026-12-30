@@ -1,5 +1,7 @@
 # Documentation Policy
 
+**Status**: Draft
+
 ## 1. Source of truth
 
 - Engineering docs live in **this repo**.

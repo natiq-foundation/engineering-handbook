@@ -1,5 +1,7 @@
 # Code Review Policy
 
+**Status**: Draft
+
 ## 1. Requirement
 
 Every change to `main` requires a pull request with **at least one human

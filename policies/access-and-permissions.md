@@ -1,5 +1,7 @@
 # Access & Permissions Policy
 
+**Status**: Draft
+
 ## 1. Principle
 
 **Least privilege.** Access is granted for a specific task and reviewed

@@ -1,5 +1,7 @@
 # Frontend Standards
 
+**Status**: Draft
+
 - **Framework**: React (PWA/TS) + Vite
 - **UI/UX Framework:** shadcn
 - **API SDK:** nq-sdk

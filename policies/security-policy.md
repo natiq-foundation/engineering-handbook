@@ -1,5 +1,7 @@
 # Security Policy
 
+**Status**: Draft
+
 ## 1. Secrets
 
 - **Never** commit secrets to the repository.

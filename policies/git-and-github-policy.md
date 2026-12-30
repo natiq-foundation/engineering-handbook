@@ -1,5 +1,7 @@
 # Git & GitHub Policy
 
+**Status**: Draft
+
 ## 1. GitHub is our git server
 
 GitHub is the **single source of truth** for all source code, documentation,

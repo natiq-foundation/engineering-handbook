@@ -1,5 +1,7 @@
 # Architecture Standards
 
+**Status**: Draft
+
 ## 1. Principles
 
 - **Simple over clever.** Prefer the boring, readable solution.

@@ -1,5 +1,7 @@
 # Documentation Writing Standard
 
+**Status**: In Progress
+
 ## Purpose
 
 This standard defines how documentation in the Engineering Handbook should be written so that it is clear, consistent, and easy to maintain.
