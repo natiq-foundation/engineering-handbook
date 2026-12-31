@@ -17,5 +17,4 @@
 
 ## Quran
 
-- `/[lang-code]/quran/[display_type]/[rasm)olMushaf_slug][surah_number]`
-- `/[lang-code]/quran/[display_type]/[rasm)olMushaf_slug][surah_number]:[ayah-number]`
+- `/[lang-code]/quran/surah/[rasmـolMushaf_slug][surah_number]#[ayah-number]`
