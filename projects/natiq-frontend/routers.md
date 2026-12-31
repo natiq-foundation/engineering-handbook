@@ -15,6 +15,10 @@
 - `/[lang-code]/bookmarks`
 - `/[lang-code]/settings`
 
-## Quran
+## Read Quran
 
 - `/[lang-code]/quran/surah/[rasmـolMushaf_slug][surah_number]#[ayah-number]`
+
+## Recitation Correction
+
+- `/[lang-code]/correction`
