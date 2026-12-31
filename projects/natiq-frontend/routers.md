@@ -17,7 +17,7 @@
 
 ## Read Quran
 
-- `/[lang-code]/quran/surah/[rasmـolMushaf_slug][surah_number]#[ayah-number]`
+- `/[lang-code]/quran/surah/[rasm_olMushaf_slug][surah_number]#[ayah-number]`
 
 ## Recitation Correction
 

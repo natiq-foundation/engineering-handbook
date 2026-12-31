@@ -64,18 +64,23 @@ src
 │ │ ├─ FooterWrapped
 │ │ └─ ...
 │ │
-│ └─ features (Active components with logic)
-│   ├─ darkMode
-│   │ ├─ DarkModeToggle.tsx
-│   │ └─ useDarkMode.ts (Save data on cookie)
-│   ├─ SearchBar
-│   │ ├─ SearchBar.tsx
-│   │ ├─ api.ts (Get search result from api)
-│   │ └─ forward.ts (Forward to selected item)
-│   ├─ user
-│   │ ├─ User.tsx (Profile Button on corner)
-│   │ └─ useUser.ts
-│   └─ ...
+│ ├─ features (Active components with logic)
+│ │ ├─ darkMode
+│ │ │ ├─ DarkModeToggle.tsx
+│ │ │ └─ useDarkMode.ts (Save data on cookie)
+│ │ ├─ SearchBar
+│ │ │ ├─ SearchBar.tsx
+│ │ │ ├─ api.ts (Get search result from api)
+│ │ │ └─ forward.ts (Forward to selected item)
+│ │ ├─ user
+│ │ │ ├─ User.tsx (Profile Button on corner)
+│ │ │ └─ useUser.ts
+│ │ └─ ...
+│ │
+│ └─ modules (Large UI blocks)
+│   └─ Navigation
+│     ├─ Navigation.tsx
+│     └─ NavigationButton.tsx
 │
 ├─ layouts
 │ ├─ AppLayout.tsx
