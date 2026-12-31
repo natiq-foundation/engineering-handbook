@@ -50,6 +50,14 @@ and technical collaboration. No other git host is used.
 
 Branch names are lowercase, hyphenated: `feature/book-ingestion`.
 
+### Forks
+
+- Contributors may work in a personal fork and open a pull request from
+  the fork's `main` branch to the organization repository's `main`.
+- The branch naming rules apply to working branches; a personal fork's
+  `main` is exempt.
+- Direct pushes to the organization repository's `main` remain prohibited.
+
 ## 6. Commits
 
 - Use **Conventional Commits**: `type(scope): summary`.
