@@ -7,7 +7,7 @@
 GitHub is the **single source of truth** for all source code, documentation,
 and technical collaboration. No other git host is used.
 
-- All repositories live in the `<org>` organization.
+- All repositories live in the `natiq-foundation` organization.
 - All work is tracked in issues and pull requests.
 - CI runs in GitHub Actions.
 

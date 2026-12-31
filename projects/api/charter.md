@@ -9,7 +9,7 @@
 | Field                  | Value                           |
 | ---------------------- | ------------------------------- |
 | **Project Name**       | API                             |
-| **Project Repo**       | quran-api                       |
+| **Project Repo**       | natiq-api                       |
 | **Project Manager**    | [nyzd](https://github.com/nyzd) |
 | **Development Team**   | Backend                         |
 | **Start Date**         | 2025-02-24                      |
