@@ -16,7 +16,7 @@
 ## First week
 
 - Read [standards/](../standards/README.md) for how we build.
-- Read [operating-model](https://github.com/<org>/operating-model) to see
+- Read [operating-model](https://github.com/natiq-foundation/operating-model) to see
   who owns what.
 - Open one small PR — documentation fixes count.
 

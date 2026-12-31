@@ -4,7 +4,7 @@
 
 - **Framework**: React (PWA/TS) + Vite
 - **UI/UX Framework:** Yakad
-- **Template**: [yakad-template](https://github.com/natiq-foundation/yakad/template)
+- **Template**: [yakad-template](https://github.com/natiq-foundation/yakad/tree/main/template)
 
 ## Naming
 

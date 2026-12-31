@@ -37,7 +37,7 @@ is the default.
 - Customer data is never used to train or prompt an agent without recorded
   consent.
 - Data handling rules live in
-  [operating-model/regulations](https://github.com/<org>/operating-model).
+  [operating-model/regulations](https://github.com/natiq-foundation/operating-model).
 
 ## 6. Dependencies and licensing
 

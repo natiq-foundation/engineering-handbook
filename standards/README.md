@@ -1,7 +1,5 @@
 # Standards
 
-# Standards
-
 How we build. Standards are defaults — deviating is allowed when the reason
 is recorded in an ADR.
 

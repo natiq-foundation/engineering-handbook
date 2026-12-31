@@ -6,7 +6,7 @@
 
 - Engineering docs live in **this repo**.
 - Operating model docs live in
-  [operating-model](https://github.com/<org>/operating-model).
+  [operating-model](https://github.com/natiq-foundation/operating-model).
 - Code-adjacent docs (architecture, ADRs, API) live in **the code repo's
   `docs/`** and are linked from here.
 
@@ -33,7 +33,8 @@
 
 ## 5. Structure
 
-- Only `README.md` sits at the repository root.
+- `README.md` sits at the repository root, and every folder may have its own
+  `README.md` describing its contents.
 - All other Markdown lives under `docs/`.
 - Standard GitHub community files (`CONTRIBUTING.md`, `SECURITY.md`,
   `CODE_OF_CONDUCT.md`) are the exception.
